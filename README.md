@@ -55,6 +55,10 @@ ShareOut is built for people **and** AI agents. An agent can publish a real, liv
 
 Get a token and read the full docs at [docs.shareout.site](https://docs.shareout.site), the [ShareOut Skill](https://github.com/getshareout/shareout-skill), and the [SDK](https://github.com/getshareout/shareout-sdk).
 
+## Contributing
+
+Want to add a recipe? See [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
+
 ## License
 
 [MIT](LICENSE) © ShareOut
