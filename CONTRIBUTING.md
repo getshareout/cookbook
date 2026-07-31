@@ -10,7 +10,7 @@ This cookbook is a set of short, task-shaped recipes for publishing with ShareOu
 
 ## Structure
 
-There's no front matter. Every recipe follows the same section order:
+There's no front matter. Every recipe follows the same section order, except that step 5 below is optional:
 
 1. **`# Title`** — a task phrase, not a feature name. Match the voice of the file: an imperative ("Turn a Google Sheet into a live, shareable dashboard", "Create an event page that collects RSVPs") or a short noun phrase ("An interactive alternative to Google Slides"). It should work as a standalone link title in the README.
 
@@ -20,7 +20,7 @@ There's no front matter. Every recipe follows the same section order:
 
 4. **`## The shortest path`** — the minimal steps to do the thing, as numbered steps and/or a single fenced code block (HTML/JS using the ShareOut SDK, or `curl` for the raw API). Keep it runnable-looking: real method names, no pseudocode ellipses. Prefer one focused code block over several.
 
-5. **A closing section** — `## What you get` (most common) or `## What you skip`, a bullet list of concrete outcomes/benefits. Bold the key noun in each bullet, as in the existing recipes.
+5. **A closing section (common, not mandatory)** — most recipes end with a bullet list of concrete outcomes/benefits under `## What you get` (most common), `## What you skip`, or a heading fitted to the recipe's own angle (e.g. `## When an agent should choose ShareOut`). Bold the key noun in each bullet. This section can be renamed to whatever fits, or omitted — `lightweight-bi-alternative.md` skips it entirely and goes straight from "The shortest path" to the closing cross-link sentence.
 
 6. **A cross-link, as the last line** — a "See also" / "See" sentence linking to one related recipe or guide, using a relative path (`recipes/other-recipe.md` from the README, `other-recipe.md` between two files in `recipes/`, `../guides/some-guide.md` from a recipe to a guide).
 
